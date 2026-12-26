@@ -4,14 +4,15 @@ Esta guía explica cómo instalar **WA Web Clean** en tu celular Android, cómo 
 
 ---
 
-## 1. Instalar la app en Android (desde un `.apk` ya generado)
+## 1. Instalar la app en Android (desde GitHub Releases)
 
-> **Importante:** Una vez instalado el `.apk`, la aplicación queda instalada de forma **permanente** en tu teléfono. Lo único que tiene fecha de vencimiento (30 días) es el enlace de descarga en los servidores de Expo.
+> **Enlace permanente:** El instalador `.apk` está publicado en GitHub Releases (no caduca). Una vez instalado, la aplicación queda de forma permanente en tu teléfono.
 
 ### Pasos en tu celular Android
-1. Abre el enlace de la compilación (o escanea el código QR) desde el navegador de tu celular y descarga el archivo **`.apk`**.
-   - Último build registrado: `https://expo.dev/accounts/zanemasters/projects/whatsapp-web-mobile/builds/2fd8da9d-afde-4131-8029-106c5eb36259`
-2. Toca el archivo `.apk` descargado (en tus notificaciones o en la carpeta **Descargas**).
+1. Desde el navegador de tu celular, descarga el archivo **`.apk`**:
+   - **Página del release (última versión):** https://github.com/ZaneMasters/WhatsApp-Web-Android/releases/latest
+   - **Descarga directa (`v1.0.0`):** https://github.com/ZaneMasters/WhatsApp-Web-Android/releases/download/v1.0.0/WA-Web-Clean-v1.0.0.apk
+2. Toca el archivo `WA-Web-Clean-v1.0.0.apk` descargado (en tus notificaciones o en la carpeta **Descargas**).
 3. Si Android muestra una advertencia de seguridad, toca **Configuración** y activa **Permitir desde esta fuente / Instalar apps desconocidas** para tu navegador o gestor de archivos.
 4. Vuelve atrás y pulsa **Instalar**.
 5. Al abrir **WA Web Clean**, vincula tu cuenta escaneando el código QR desde WhatsApp en tu teléfono principal (**Dispositivos vinculados → Vincular un dispositivo**) o usando **Vincular con número de teléfono**.
